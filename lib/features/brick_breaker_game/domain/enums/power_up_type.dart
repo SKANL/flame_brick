@@ -1,0 +1,15 @@
+enum PowerUpType {
+  ballFast,
+  ballSlow,
+  paddleLong,
+  paddleShort,
+  fireBall,
+  extraBall,
+  bottomShield,
+  invertedControls,
+  heavyBall,
+  scoreMultiplier,
+  shrinkBall,
+  paddleFreeze,
+  ballInvisible,
+}
